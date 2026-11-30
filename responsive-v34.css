@@ -1,0 +1,22 @@
+/* Final layout override. The body is the real browser viewport; the width-first
+   logical frame is scaled uniformly, and only vertical regions are reflowed. */
+html,body{width:100%;height:100%;height:100dvh;overflow:hidden!important;overscroll-behavior:none;margin:0;padding:0}
+main.phone{position:absolute!important;left:var(--v34-left,0px)!important;top:var(--v34-top,0px)!important;width:390px!important;height:var(--v34-height,844px)!important;transform:scale(var(--figma-scale,1))!important;transform-origin:top left!important;max-width:none!important;max-height:none!important;margin:0!important;overflow:hidden!important}
+.scene-v18,.work-v17,.figma-screen{flex:none!important;width:390px!important;height:var(--v34-height,844px)!important;min-height:0!important;max-height:none!important;padding:0!important;overflow:hidden!important}
+.v34-safe-probe{position:absolute;visibility:hidden;pointer-events:none;width:0;height:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+.scene-v18>.v34-positioned,.work-v17>.v34-positioned{translate:var(--v34-x,0px) var(--v34-y,0px)!important}
+.scene-v18>.v34-positioned[style*="--v34-w"]{width:var(--v34-w)!important}
+.scene-v18>.v34-positioned[style*="--v34-h"],.work-v17>.v34-positioned[style*="--v34-h"]{height:var(--v34-h)!important}
+.scene-v18>.ref-bg18{object-fit:cover!important;object-position:50% 50%;height:var(--v34-height,844px)!important;width:390px!important}
+.scene-v18>.cast18{object-fit:contain!important}
+.work-v17>#board{transform:translate(var(--v34-board-x,0px),var(--v34-board-y,0px)) scale(var(--v34-board-scale,1))!important;transform-origin:top left!important;touch-action:none}
+.work-v17 #board #canvas,.work-v17 #board .hint24{width:100%!important;height:100%!important;touch-action:none}
+.work-v17 #board #rotate{width:var(--v34-rotate-size,44px)!important;height:var(--v34-rotate-size,44px)!important;min-height:var(--v34-rotate-size,44px)!important;right:calc(var(--v34-rotate-size,44px) * -.5)!important;top:calc(var(--v34-rotate-size,44px) * -.5)!important}
+.work-v17 #board .lensCount24{font-size:max(14px,var(--v34-board-label,11px));height:auto;line-height:1.2}
+.work-v17 .tray17{overflow:hidden!important}
+.work-v17 .tray17>img{height:123px!important;translate:0 var(--v34-child-y,0px)!important}
+.work-v17 .tray17>.text17,.work-v17 .tray17>#tray,.work-v17 .tools17>.fv-button,.work-v17 .actions17>.fv-button{translate:0 var(--v34-child-y,0px)!important}
+.scene-v18 .button18,.scene-v18 .easyMode33,.work-v17 .fv-button,.work-v17 .restore{min-height:var(--v34-touch-min,44px)!important}
+.scene-v18 .pick18{min-height:var(--v34-touch-min,44px)!important}
+.pick-detail{height:100%;box-sizing:border-box;padding:16px}
+.pick-card{max-height:100%;overscroll-behavior:contain}
