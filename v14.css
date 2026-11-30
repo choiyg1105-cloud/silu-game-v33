@@ -1,0 +1,12 @@
+.restore .tray-piece{width:100%;height:100%;object-fit:contain!important;display:block;filter:drop-shadow(0 1px 2px #1d0c1e50)}
+.restore.filled{padding:4px;background:#e9d6af;border-color:#b99b67}
+.gamepage:has(.openbook) .pickgrid{gap:5px;min-height:0}
+.pick-example{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;min-height:44px;overflow:hidden;gap:3px;border:1px solid #bd9a73;border-radius:6px;background:#f9edcead;color:#5c3b4b;padding:3px 2px;font-size:10px;font-weight:700;line-height:1.2;cursor:pointer}
+.pick-example .pick-image{width:100%;height:100%;max-height:58px;min-height:0;object-fit:contain!important;flex:1 1 auto}
+.pick-example span{display:block;min-height:0;border:0!important;padding:0!important;background:none!important;font-size:10px!important;white-space:nowrap}
+.pick-detail{position:absolute;inset:0;z-index:30;display:grid;place-items:center;background:#35253ac9;padding:22px}
+.pick-card{display:flex;flex-direction:column;align-items:center;width:100%;max-width:310px;max-height:90%;overflow:auto;padding:24px 20px;gap:12px;background:#faecd5;border:2px solid #b89a68;border-radius:16px;box-shadow:0 8px 24px #21112699;text-align:center;color:#56394a;font-size:13px}.pick-card h2{margin:0;font-size:22px}.pick-card p{margin:0;font-size:14px;line-height:1.55}.pick-card small{font-size:11px}.pick-card .pick-large{width:85%;height:170px;object-fit:contain}.pick-card .gamebtn{width:100%}
+.scene-enter{animation:sceneIn .25s ease-out both}.actor-enter{animation:actorIn .42s ease-out both}.book-opening .openbook{animation:bookOpen .4s ease-out both;transform-origin:center}.sunset-scene:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#94656417,#d8945b20 65%,#43243d22);pointer-events:none;z-index:0}
+@keyframes sceneIn{from{opacity:.72}to{opacity:1}}@keyframes actorIn{from{opacity:0;translate:14px 0}to{opacity:1;translate:0 0}}@keyframes bookOpen{from{opacity:.15;scale:.92 1}to{opacity:1;scale:1}}
+@media(prefers-reduced-motion:reduce){.scene-enter,.actor-enter,.book-opening .openbook{animation:none}}
+.inspection-wait{min-height:180px;display:grid;place-content:center;text-align:center;color:#634354;gap:12px}.inspection-wait b{font-size:24px}.inspection-wait p{font-size:13px;margin:0}.grade-reveal{animation:sceneIn .35s ease-out both}
