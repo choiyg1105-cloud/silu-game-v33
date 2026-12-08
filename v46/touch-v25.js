@@ -1,0 +1,9 @@
+'use strict';
+const alphaBytes25={};
+function decode25(s){const chars='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/',out=[];let v=0,n=0;for(const c of s){if(c==='=')break;const k=chars.indexOf(c);if(k<0)continue;v=(v<<6)|k;n+=6;if(n>=8){n-=8;out.push((v>>n)&255)}}return Uint8Array.from(out)}
+function hitHand25(type,rect,x,y){const m=HAND_ALPHA25[type];if(!m||!rect||rect.width<=0||rect.height<=0||x<rect.left||y<rect.top||x>=rect.left+rect.width||y>=rect.top+rect.height)return false;const px=Math.floor((x-rect.left)*m.w/rect.width),py=Math.floor((y-rect.top)*m.h/rect.height),i=py*m.w+px;const bytes=alphaBytes25[type]||(alphaBytes25[type]=decode25(m.bits));return !!(bytes[i>>3]&(1<<(i&7)))}
+function captureHand25(e){const p=prank;if(!p||p.state!=='active'||!p.hand)return false;const img=p.hand.querySelector('img');if(!img||!hitHand25(p.type,img.getBoundingClientRect(),e.clientX,e.clientY))return false;e.preventDefault();e.stopPropagation();e.stopImmediatePropagation?.();p.handTouched25=true;blockPrank();return true}
+const install25=installPointers;installPointers=function(){install25();const board=$('#board');if(board.addEventListener)board.addEventListener('pointerdown',captureHand25,{capture:true,passive:false});else board.onpointerdown=captureHand25};
+const mount25=mountHand23;mountHand23=function(type,p){const el=mount25(type,p);el.querySelector('button')?.remove();if(tutorial&&type==='B'){const marker=document.createElement('span');marker.className='touchCue25';marker.textContent='☝';marker.setAttribute('aria-hidden','true');el.append(marker)}return el};
+// Tutorial touch guidance is shown by executePrank when the hand appears.
+const stop25=endPrank;endPrank=function(blocked=false){const p=prank;if(tutorial&&p&&!p.handTouched25){speak19('T10-GUIDE','tutorial-touch');return}if(p?.hand)p.hand.querySelector('.touchCue25')?.remove();stop25(blocked)};

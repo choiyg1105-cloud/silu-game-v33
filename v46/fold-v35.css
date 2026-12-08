@@ -1,0 +1,56 @@
+.v35-safe{position:absolute;visibility:hidden;pointer-events:none;width:0;height:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+html,body{margin:0;width:100%;height:100%;height:100dvh;overflow:hidden;overscroll-behavior:none}
+main.phone.v35-phone{left:var(--v35-left)!important;top:var(--v35-top)!important;height:var(--v35-height)!important;transform:scale(var(--figma-scale,1))!important;transform-origin:top left!important}
+.v35-phone .work-v17,.v35-phone .scene-v18{flex:none!important;height:var(--v35-height)!important;min-height:0!important;overflow:hidden!important}
+.v35-phone .scene-v18>.ref-bg18{height:var(--v35-height)!important;object-fit:cover!important}
+.v35-phone .scene-v18>.v35-placed{translate:0 var(--v35-translate)!important;height:var(--v35-resize)!important}
+.v35-phone .scene-v18 .button18,.v35-phone .work-v17 .fv-button{min-height:var(--v35-hit,44px)!important}
+.v35-phone .work-v17 #board{transform:translateX(var(--v35-board-inset,0px)) scale(var(--v35-board-scale,1))!important;transform-origin:top left!important;touch-action:none}
+.v35-phone .work-v17 .tray17,.v35-phone .work-v17 .tools17,.v35-phone .work-v17 .actions17{translate:0 var(--v35-bottom-shift,0px)}
+.v35-phone .work-v17 #board canvas{touch-action:none;user-select:none}
+.v35-phone .work-v17 #rotate{min-width:var(--v35-rotate-size,44px);min-height:var(--v35-rotate-size,44px);font-size:18px;pointer-events:auto}
+.v35-phone .work-v17 #tray .restore{touch-action:none}
+.v35-phone .work-v17 #tray .restore:disabled{opacity:.72}
+.v35-work-status{position:absolute;left:15px;right:15px;bottom:17px;text-align:center;color:#492b38;font:700 11px/1.25 'Heir of Light',serif;z-index:2;pointer-events:none}
+.v35-phone .work-v17 #watch.v35-clock{font-size:14px!important;font-variant-numeric:tabular-nums}
+.v35-phone .work-v17 #watch.urgent{color:#8c283d}
+.v35-phone .work-v17 #finish[aria-disabled="true"]{opacity:.65}
+.v35-phone .work-v17 #finish.v35-ready{filter:drop-shadow(0 0 5px #d8b16e)}
+.v35-phone .scene-v18 .v35-grounded{object-position:center bottom}
+.v35-phone .work-v17 .piece-selection{pointer-events:none}
+.v35-phone .work-v17 .piece-selection #rotate{right:0;top:auto;bottom:calc(100% + 6px)}
+.v35-phone .work-v17 .piece-selection.rotate-below #rotate{top:calc(100% + 6px);bottom:auto}
+.v35-phone .work-v17 #SEW.v35-sew-ready{filter:drop-shadow(0 0 4px #83d7aa)}
+.v35-phone .work-v17 .v35-tutorial-action{outline:2px solid #f5d57c;outline-offset:1px}
+
+.v35-phone .scene-v18 .easyMode33{min-height:var(--v35-hit,44px)}
+.scene-v18 .speech43,.v35-phone .work-v17 .gvoice .dpanel > div{
+  word-break:keep-all;overflow-wrap:break-word;text-wrap:pretty;
+}
+
+.scene-v18 .first44{margin:0;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:6px}
+.scene-v18 .first44 svg{width:100%;height:100%;display:block}
+.scene-v18 .first44 figcaption{margin:auto;padding:5px 12px;border-radius:12px;background:#fbefd7;
+  color:#4a3040;font-size:13px;text-align:center;word-break:keep-all}
+.first44-flap{transform-origin:27px 33px}
+.first44-closed{transform:scaleX(-.46)}
+.first44-unfold{animation:first44-unfold .8s ease-in-out both}
+.first44-retract{animation:first44-retract .8s ease-in-out both}
+.first44-scrap{animation:first44-scrap .65s ease-out both}
+.first44-transfer{animation:first44-transfer .7s ease-out both}
+.first44-return{animation:first44-return .7s ease-out both}
+.first44-light{stroke-dasharray:9 130;animation:first44-light 1s .7s ease-out both}
+.first44-sunset{animation:first44-sunset .9s ease-out both}
+@keyframes first44-unfold{from{transform:scaleX(-.46)}to{transform:scaleX(1)}}
+@keyframes first44-retract{from{transform:scaleX(1)}to{transform:scaleX(-.46)}}
+@keyframes first44-scrap{from{transform:translate(0,0)}to{transform:translate(21px,13px)}}
+@keyframes first44-transfer{from{opacity:.56;transform:translate(-32px,0)}to{opacity:1;transform:translate(0,0)}}
+@keyframes first44-return{from{opacity:.35}to{opacity:1}}
+@keyframes first44-light{from{stroke-dashoffset:139;opacity:0}45%{opacity:.85}to{stroke-dashoffset:0;opacity:0}}
+@keyframes first44-sunset{to{opacity:0}}
+@media(prefers-reduced-motion:reduce){
+ .first44 svg *{animation:none}
+ .first44-retract{transform:scaleX(-.46)}
+ .first44-scrap{transform:translate(21px,13px)}
+ .first44-light,.first44-sunset{opacity:0}
+}
