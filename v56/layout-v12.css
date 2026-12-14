@@ -1,0 +1,85 @@
+/* One mobile composition grid for all player-facing screens. */
+:root{--screen-inset:14px;--ui-gap:8px;--panel-ink:#513348;--panel-cream:#f9ecd5;--panel-edge:#ba986b}
+main.phone{width:min(100%,390px);height:min(100dvh,720px);max-width:390px;max-height:720px;margin:auto;overflow:hidden}
+.gamepage,.gwork{width:100%;height:100%;box-sizing:border-box;min-width:0;min-height:0}
+.gamepage button,.gwork button{min-height:44px;min-width:0;box-sizing:border-box}
+.gamepage .gamebtn,.gwork .gamebtn{letter-spacing:.03em;text-align:center;line-height:1.2}
+.gamepage.main-menu{display:grid;grid-template-rows:minmax(0,1fr) auto;align-content:stretch;padding:20px 22px 26px;background-position:center}
+.main-menu .glogo{grid-row:1;align-self:start;justify-self:center;width:86%;margin:8px auto 0;max-height:138px}
+.main-menu .menubottom{grid-row:2;position:relative;inset:auto;display:grid;grid-template-columns:1fr;width:min(100%,300px);justify-self:center;gap:10px;justify-items:center}
+.main-menu #start{width:100%;height:58px}.main-menu #tutorial{width:78%;height:48px}
+/* Dialogue: a dedicated top bar, a true character stage, and a fixed UI footer. */
+.gamepage:has(.characters.cinematic){display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:64px minmax(0,1fr) auto;gap:0;overflow:hidden}
+.gamepage:has(.scene-chapter){grid-template-rows:64px 32px minmax(0,1fr) auto}
+.gamepage .scenetop{position:relative;inset:auto;grid-row:1;display:flex;align-items:center;justify-content:center;height:auto;min-width:0;padding:5px var(--screen-inset);pointer-events:none}
+.gamepage .scenetop .glogo{width:52%;max-width:184px;max-height:53px;margin:0;object-fit:contain}
+.gamepage:has(.scene-skip) .scenetop{justify-content:flex-start}
+.gamepage .scene-skip{position:absolute;right:var(--screen-inset);top:10px;min-height:44px;z-index:5;padding:5px 10px;text-align:center}
+.gamepage .characters.cinematic{position:relative;inset:auto;grid-row:2;display:flex;align-items:end;justify-content:center;min-height:0;overflow:hidden;z-index:1}
+.gamepage:has(.scene-chapter) .characters.cinematic{grid-row:3}
+.gamepage .scene-chapter{position:relative;grid-row:2;inset:auto;margin:0 auto;transform:none;align-self:center;justify-self:center;font-size:11px;line-height:1.15;padding:6px 12px;max-width:90%;height:auto;white-space:nowrap}
+.gamepage .characters.cinematic .person.solo,.gamepage.scene-interior .characters.cinematic .person.solo,.gamepage.scene-exterior .characters.cinematic .person.solo,.gamepage.scene-auditorium .characters.cinematic .person.solo{position:absolute;top:auto;bottom:3%;left:50%;transform:translateX(-50%);width:94%;height:100%;max-width:none;object-fit:contain;object-position:center bottom}
+.gamepage.scene-exterior .characters.cinematic .person.solo{width:88%;height:94%}
+.gamepage.scene-auditorium .characters.cinematic .person.solo{bottom:14%;width:86%;height:86%}
+.gamepage .delivered-shadow{bottom:0;width:60%;height:23%;z-index:0}.gamepage.scene-auditorium .delivered-shadow{bottom:10%}
+.gamepage .bottomscene.cinematic-dialog{position:relative;inset:auto;grid-row:3;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:0 var(--screen-inset) max(14px,env(safe-area-inset-bottom));background:linear-gradient(transparent,#39283888);pointer-events:auto;z-index:4}
+.gamepage:has(.scene-chapter) .bottomscene.cinematic-dialog{grid-row:4}
+.gamepage .cinematic-dialog .dpanel{display:flex;justify-content:center;box-sizing:border-box;width:100%;height:auto;min-height:104px;padding:29px 22px 17px;background-size:100% 100%;margin:0;gap:0}
+.gamepage .cinematic-dialog .dpanel>b{left:19%;top:12.5%;width:22%;font-size:12px;line-height:1.1}
+.gamepage .cinematic-dialog .dpanel>div{font-size:12px;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere;max-width:100%}
+.gamepage .cinematic-dialog .gamebtn{width:100%;justify-self:stretch;min-height:45px;height:auto;font-size:14px;margin:0}
+.gamepage .cinematic-dialog:has(#picks){grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.gamepage .cinematic-dialog:has(#picks) .dpanel{grid-column:1/-1}
+.gamepage .cinematic-dialog:has(#picks) #picks{grid-column:1;font-size:12px}.gamepage .cinematic-dialog:has(#picks) #end{grid-column:2}
+.gamepage .cinematic-dialog>p{margin:0!important;grid-column:1/-1;font-size:12px;line-height:1.35}
+.gamepage:not(:has(.scenetop)):has(.characters.cinematic) .characters.cinematic{grid-row:1/3}
+/* Work: fixed row heights and one remaining-space work surface. */
+.gwork{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:58px 75px minmax(130px,1fr) 58px 64px 62px;gap:0;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);overflow:hidden}
+.gwork .ghud{height:auto;min-height:0;padding:4px var(--screen-inset);gap:10px}
+.gwork .stagebadge{padding-left:20px;padding-right:20px;height:48px}
+.gwork .stagebadge:has(.tut-skip){padding-right:89px}
+.gwork .stagebadge:has(.tut-skip) strong{font-size:11px;letter-spacing:.025em}
+.gwork .stagebadge .tut-skip{right:9px!important;width:72px;min-height:44px!important;font-size:9px!important}
+.gwork .gvoice{height:auto;min-height:0;padding:4px var(--screen-inset);gap:8px}
+.gwork .gvoice .dpanel{height:67px;min-height:67px;padding:19px 16px 8px}
+.gwork .gvoice .dpanel>b{left:19%;top:12.5%;font-size:10px}
+.gwork .gvoice .dpanel>div{font-size:11px;line-height:1.4;max-height:39px}
+.gwork .gboard{margin:5px var(--screen-inset);min-height:0;height:auto;max-width:100%;align-self:stretch;overflow:hidden}
+.gwork .gtray{height:auto;min-height:0;margin:0 var(--screen-inset) 3px;padding:6px 17px;gap:8px}
+.gwork .gtools,.gwork .gactions{height:auto;min-height:0;margin:0;padding:5px var(--screen-inset);gap:8px;align-items:stretch}
+.gwork .gtools{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gwork .gactions{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.6fr);align-items:center}
+.gwork .gtool,.gwork .gactions .gamebtn{min-height:44px;height:100%;max-height:53px;margin:0}
+.gwork .tutorial-guide{max-width:60%;font-size:10px}
+/* Result and notebook: content rows fit screen, with scroll only as a fallback. */
+.gamepage:has(.resultpanel){display:grid;grid-template-rows:auto minmax(92px,1fr) auto auto;gap:8px;align-content:stretch;padding:10px var(--screen-inset) max(10px,env(safe-area-inset-bottom));overflow-y:auto}
+.gamepage:has(.resultpanel) .resulthead,.gamepage:has(.resultpanel) .resultart,.gamepage:has(.resultpanel) .resultpanel,.gamepage:has(.resultpanel) .resultfoot{margin:0;min-width:0}
+.gamepage:has(.resultpanel) .resultart{max-height:none;max-width:100%;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:4px;justify-items:center;padding:5px 8px}
+.gamepage:has(.resultpanel) .resultart img{width:100%;height:100%;min-height:0;max-width:100%;max-height:148px;object-fit:contain}
+.gamepage:has(.resultpanel) .resultpanel{padding:35px 35px 24px;min-height:0;display:flex;gap:0;justify-content:flex-start}
+.gamepage:has(.resultpanel) .resultpanel .scoreline{margin-bottom:7px}
+.gamepage:has(.resultpanel) .rating .bar{margin:3px 0 6px}
+.gamepage:has(.resultpanel) .resultfoot{padding:0}
+.gamepage:has(.openbook){display:grid;grid-template-rows:auto minmax(200px,1fr) auto auto;gap:8px;padding:10px var(--screen-inset) max(12px,env(safe-area-inset-bottom));overflow-y:auto}
+.gamepage:has(.openbook) .noteheading,.gamepage:has(.openbook) .openbook,.gamepage:has(.openbook)>.dpanel,.gamepage:has(.openbook) .resultfoot{margin:0;min-width:0}
+.gamepage:has(.openbook) .noteheading{padding:8px;min-height:58px;justify-content:center}.notecover{height:46px;width:36px}.noteheading h2{font-size:17px}
+.gamepage:has(.openbook) .openbook{min-height:200px;max-height:none;display:grid;grid-template-columns:1fr 1fr;padding:22px 23px 32px;gap:17px}
+.gamepage:has(.openbook) .bookpage{display:grid;grid-template-rows:auto minmax(65px,1fr) auto;justify-content:stretch;align-content:stretch;align-items:center;gap:7px;min-width:0;overflow:hidden}
+.gamepage:has(.openbook) .bookshadow{height:100%;max-height:150px;min-height:0;width:100%;object-fit:contain}
+.gamepage:has(.openbook) .pickgrid{height:100%;grid-template-rows:1fr 1fr;gap:5px}
+.gamepage:has(.openbook) .pickgrid span{min-height:0;line-height:1.25;font-size:10px}
+.gamepage:has(.openbook)>.dpanel{min-height:86px}
+.gamepage:has(.openbook) .resultfoot{padding:0}
+/* v0.13: give the actor a stable, explicitly sized stage even when the card changes. */
+.gamepage.active-cinematic{display:flex;flex-direction:column;gap:0}
+.gamepage.active-cinematic .scenetop{flex:0 0 58px;height:58px}
+.gamepage.active-cinematic .scene-chapter{position:absolute;top:62px;left:50%;transform:translateX(-50%);margin:0;z-index:5}
+.gamepage.active-cinematic .characters.cinematic{position:relative;inset:auto;flex:1 1 0;min-height:210px;width:100%;height:auto;overflow:visible;display:block;z-index:1}
+.gamepage.active-cinematic .characters.cinematic .visible-portrait{position:absolute!important;display:block!important;visibility:visible!important;opacity:1!important;left:50%!important;top:auto!important;bottom:0!important;transform:translateX(-50%)!important;width:91%!important;height:96%!important;object-fit:contain!important;object-position:center bottom!important;z-index:2}
+.gamepage.active-cinematic .characters.cinematic .visible-portrait.guestfocus{height:100%!important;width:94%!important}
+.gamepage.active-cinematic.scene-auditorium .characters.cinematic .visible-portrait{height:86%!important;bottom:9%!important}
+.gamepage.active-cinematic .bottomscene.cinematic-dialog{position:relative;inset:auto;flex:0 0 auto;z-index:4}
+.gamepage:has(.openbook) .bookpage:first-child{grid-template-rows:auto minmax(130px,1fr) auto;gap:5px}
+.gamepage:has(.openbook) .bookpage:first-child .bookshadow{width:100%;height:100%;max-height:none;min-height:0;object-fit:contain!important;object-position:center}
+@media(max-width:350px){:root{--screen-inset:10px}.gamepage .cinematic-dialog .dpanel{padding-left:18px;padding-right:18px}.gamepage:has(.resultpanel) .resultpanel{padding-left:26px;padding-right:26px}.gamepage:has(.openbook) .openbook{padding-left:19px;padding-right:19px;gap:12px}.gwork .stagebadge:has(.tut-skip){padding-right:76px}.gwork .stagebadge .tut-skip{width:60px;right:7px!important}.gwork .gvoice{gap:5px}.gwork .gvoice .dpanel{padding-left:12px;padding-right:12px}}
+@media(max-height:600px){.gamepage:has(.characters.cinematic){grid-template-rows:54px minmax(0,1fr) auto}.gamepage:has(.scene-chapter){grid-template-rows:54px 28px minmax(0,1fr) auto}.gamepage .cinematic-dialog .dpanel{min-height:92px;padding-top:26px;padding-bottom:13px}.gwork{grid-template-rows:51px 63px minmax(100px,1fr) 53px 56px 56px}.gwork .stagebadge{height:43px}.gwork .gvoice .dpanel{height:57px;min-height:57px;padding-top:16px}.gwork .gvoice .dpanel>div{max-height:32px;font-size:10px}.gamepage:has(.resultpanel){gap:5px;padding-top:6px;grid-template-rows:auto minmax(65px,1fr) auto auto}.gamepage:has(.resultpanel) .resultpanel{padding:27px 28px 18px}.gamepage:has(.resultpanel) .resultart img{max-height:100px}.gamepage:has(.openbook){gap:5px;grid-template-rows:auto minmax(160px,1fr) auto auto}.gamepage:has(.openbook) .openbook{min-height:160px;padding-top:18px;padding-bottom:25px}.gamepage:has(.openbook) .bookshadow{max-height:95px}}

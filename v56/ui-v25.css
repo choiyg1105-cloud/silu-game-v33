@@ -1,0 +1,4 @@
+/* The board itself routes pointerdown by the moving image's native alpha mask. */
+.work-v17 .prank23,.work-v17 .prank23img{pointer-events:none}
+.work-v17 .touchCue25{position:absolute;left:40%;top:7%;width:36px;height:36px;border-radius:50%;border:2px solid #ffdc86;color:#fff4d7;background:#513a4bd9;display:grid;place-items:center;font-size:21px;transform:translate(-50%,-50%);pointer-events:none;animation:touchCue25 1s ease-in-out infinite;box-shadow:0 0 5px #fff1a5}
+@keyframes touchCue25{50%{scale:1.13;opacity:.72}}
