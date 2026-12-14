@@ -1,0 +1,73 @@
+/* SILU typography system — Heir of Light Regular / Bold only. */
+@font-face{font-family:'Heir of Light';src:url('./HeirofLightOTFRegular.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Heir of Light';src:url('./HeirofLightOTFBold.otf') format('opentype');font-weight:700;font-style:normal;font-display:swap}
+:root{--silu-ink:#422b3b;--silu-plum:#58364b;--silu-cream:#fbefd9;--silu-gold:#c2a171;--silu-muted:#765d65;--type-xs:11px;--type-sm:13px;--type-body:16px;--type-title:22px;--type-display:36px}
+html,body,button,input,textarea,select,.gamepage,.gwork,.gamepage button,.gwork button,.devpanel,.devpanel button{font-family:'Heir of Light',serif;font-weight:400}
+body{color:var(--silu-ink);font-size:var(--type-body);line-height:1.45}
+button,strong,b,h1,h2,h3{font-weight:700}
+button:focus-visible{outline:2px solid #e6c48c;outline-offset:2px}
+button:not(:disabled):active{scale:.98}
+/* Main menu: the logo is primary, START is the most prominent action. */
+.main-menu .glogo{width:84%;max-height:142px;margin-top:31px}
+.main-menu .menubottom{bottom:28px;left:38px;right:38px;gap:12px;align-items:center;justify-items:center}
+.gamepage .gamebtn,.gwork .gamebtn{font-size:17px;letter-spacing:.045em;font-weight:700;line-height:1.2;text-shadow:0 1px 2px #321b32;color:#fff2d8}
+.main-menu #start{min-height:58px;font-size:23px;letter-spacing:.12em;width:100%}
+.main-menu #tutorial{width:76%;min-height:47px;font-size:15px;letter-spacing:.075em}
+/* Name-tab, narrative and navigation use different text roles. */
+.gamepage .cinematic-dialog{gap:8px;bottom:3%;padding:6px 14px}
+.gamepage .cinematic-dialog .dpanel{padding:31px 24px 15px;min-height:108px;font-size:16px;font-weight:400;line-height:1.48;color:var(--silu-ink);letter-spacing:-.015em}
+.dpanel>b,.gamepage .cinematic-dialog .dpanel>b{font-size:13px;line-height:1;letter-spacing:.025em;font-weight:700;color:#fff5df;text-shadow:0 1px 1px #342235}
+.gamepage .cinematic-dialog .gamebtn{min-height:46px;font-size:15px;letter-spacing:.025em}
+.skip{font-size:11px;font-weight:400;letter-spacing:.01em;padding:5px 9px;border:1px solid #c5aa83;background:#f7ead5eb;color:#5d3b4c;border-radius:7px}
+.scene-chapter{font-size:13px;font-weight:700;letter-spacing:.06em;padding:8px 15px}
+/* Workbench: strong timer and primary action, compact utility labels. */
+.ghud{background:linear-gradient(180deg,#4f3044,#6c4658);box-shadow:0 2px 6px #38213040;padding:4px 12px;gap:8px}
+.stagebadge strong{font-size:14px;line-height:1.1;letter-spacing:.085em;font-weight:700}
+.stagebadge span{font-size:13px;line-height:1.15;font-weight:400;letter-spacing:-.01em}
+.watch{font-variant-numeric:tabular-nums;font-size:22px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.watch small{font-size:10px;font-weight:400;letter-spacing:0;margin-left:1px}
+.gvoice{gap:5px;background:#ebd3b4}
+.gvoice .dpanel{font-size:12px;font-weight:400;line-height:1.35;padding:19px 15px 7px;letter-spacing:-.025em}
+.gvoice .dpanel>b{font-size:10px;font-weight:700;letter-spacing:0}
+.gboard{margin:5px 12px 4px;border-radius:4px}
+.modepill{font-size:11px;letter-spacing:.035em;background:#f8e9cfe8;color:#664453;border:1px solid #bda47e;padding:5px 9px;border-radius:5px}
+.tutorial-guide{font-size:11px;line-height:1.45;font-weight:400;max-width:72%;padding:7px 10px;border-radius:6px;color:#4f3044}
+.gtray{font-size:12px;letter-spacing:-.02em;font-weight:700;padding:7px 12px;gap:8px}
+.gtray small{font-size:10px;font-weight:400;line-height:1.15;text-align:center}
+.tray-items{font-size:11px;font-weight:400}
+.gtools{background:linear-gradient(180deg,#eedbbb,#e5caa8);padding:5px 12px;gap:8px}
+.gwork .gtool{border-radius:8px;line-height:1.05;gap:3px;font-size:12px;font-weight:700;letter-spacing:.035em;box-shadow:0 1px 2px #593b4620}
+.gtool.selected{box-shadow:inset 0 0 0 2px #c5a273,0 2px 5px #63465135;color:#fff3dd}
+.gactions{background:#5a374c;gap:8px;padding:6px 12px}
+.gactions #finish{font-size:17px;letter-spacing:.06em}
+.gactions #undo,.gactions #reset{font-size:11px;font-weight:400}
+.state-toast{font-size:12px;font-weight:700;letter-spacing:0;box-shadow:0 2px 6px #35283644}
+.tut-skip{font-size:10px!important;font-weight:400!important;line-height:1.2!important}
+/* Evaluation: clear grade, overall total, then five equal-weight visual rows. */
+.resulthead{margin:10px 16px 0;padding:10px 12px 9px;background:#f9ecdbe8;border:1px solid #c9a878;border-radius:9px;box-shadow:0 2px 8px #432f3933}
+.resulthead h2,.noteheading h2{font-size:21px;line-height:1.2;font-weight:700;letter-spacing:-.025em;margin:0}
+.resulthead small{display:block;margin-top:4px;color:var(--silu-muted);font-size:12px;font-weight:400;letter-spacing:.015em}
+.resultart{gap:4px;margin:8px 18px 0;background:#f6ead680;border:1px solid #d4b78f90;border-radius:12px}
+.resultpanel{padding:24px 34px 17px;min-height:262px}
+.scoreline{margin:0 0 5px;padding-bottom:4px;border-bottom:1px solid #cbab80}
+.scoreline>b{font-size:42px;font-weight:700;line-height:1;color:#764660;letter-spacing:-.04em}
+.scoreline>strong{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em;color:#563246}
+.rating{font-size:11px;line-height:1.25;letter-spacing:.045em;font-weight:700}
+.rating>b{font-size:12px;font-variant-numeric:tabular-nums;letter-spacing:0}
+.rating .bar{height:5px;margin:4px 0 6px;background:#d8bd9b;border-radius:4px}
+.rating .bar i{background:linear-gradient(90deg,#9a6c79,#5f384e);border-radius:4px}
+.resultpanel p{font-size:12px;font-weight:400;line-height:1.35;margin:5px 0 0;color:#643d4c}
+.resultfoot{padding:6px 16px 10px}
+.noteheading{border:1px solid #c7a478;background:#f7e9d5e8;margin:10px 14px;padding:9px 12px;gap:10px}
+.openbook{gap:15px;padding:25px 24px}
+.bookpage{font-size:12px;font-weight:400;gap:8px}
+.bookpage>b{font-size:13px;font-weight:700;letter-spacing:.045em}
+.bookpage small,.pickgrid span{font-size:10px;line-height:1.4;font-weight:400}
+.pickgrid span{border:1px solid #b89a72;background:#f8e8ca90;color:#654153;padding:4px}
+.gamepage>.dpanel{font-size:13px;line-height:1.4;padding:26px 24px 15px}
+@media(max-width:350px){.gamepage .cinematic-dialog .dpanel{font-size:14px;padding-left:19px;padding-right:19px}.stagebadge strong{font-size:12px}.stagebadge span{font-size:11px}.gtray{padding-left:10px;padding-right:10px}.gtray small{display:none}}
+@media(max-height:600px){.gamepage .cinematic-dialog .dpanel{min-height:94px;padding-top:27px;font-size:14px}.gvoice .dpanel{font-size:11px;padding:17px 12px 6px}.gvoice .dpanel>b{font-size:9px}.resultpanel{padding:18px 30px 12px;min-height:225px}.scoreline>b{font-size:35px}.scoreline>strong{font-size:17px}.rating{font-size:10px}.rating .bar{margin:3px 0 4px}.resulthead h2{font-size:18px}.resulthead{margin-top:5px;padding:6px 10px}.resultpanel p{font-size:11px}.openbook{padding:16px 17px}.bookshadow{height:88px}}
+/* Dialogue type adjustment: 16px to 12px (3pt smaller). */
+.gamepage .cinematic-dialog .dpanel>div{font-size:12px;line-height:1.55}
+.gamepage>.dpanel>div{font-size:12px;line-height:1.5}
+.gvoice .dpanel>div{font-size:11px;line-height:1.35}

@@ -1,0 +1,43 @@
+/* Mobile type hierarchy and safe content areas, independent of artwork edges. */
+:root{--mobile-caption:11px;--mobile-label:12px;--mobile-dialogue:12px;--mobile-action:15px;--mobile-heading:19px;--mobile-grade:36px}
+main.phone{isolation:isolate;container-type:inline-size;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.gamepage,.gwork{min-width:0;min-height:0}
+.gamepage .glogo{max-width:calc(100% - 24px)}
+.gamepage .main-menu,.menubottom,.titlebottom{min-width:0}
+.main-menu #start{font-size:21px}.main-menu #tutorial{font-size:15px}
+.gamepage .gamebtn,.gwork .gamebtn{min-width:0;min-height:44px;padding:8px 15px;white-space:normal;overflow-wrap:anywhere;word-break:keep-all;font-size:var(--mobile-action);line-height:1.25}
+.gamepage .cinematic-dialog{box-sizing:border-box;left:0;right:0;gap:8px;padding:8px 14px;bottom:max(12px,env(safe-area-inset-bottom))}
+.gamepage .cinematic-dialog .dpanel{width:100%;min-width:0;min-height:109px;height:auto;box-sizing:border-box;padding:30px 24px 17px;flex:none;justify-content:center;gap:0}
+.dpanel>div{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;word-break:keep-all}
+.gamepage .cinematic-dialog .dpanel>div,.gamepage>.dpanel>div{font-size:var(--mobile-dialogue);line-height:1.6;font-weight:400;letter-spacing:0}
+.dpanel>b,.gamepage .cinematic-dialog .dpanel>b{left:19.5%;top:12.5%;width:22%;font-size:var(--mobile-label);line-height:1;letter-spacing:0;white-space:nowrap;text-align:center}
+.gamepage .cinematic-dialog .gamebtn{width:min(70%,100%);min-height:44px;font-size:var(--mobile-action);line-height:1.2;padding:8px 16px}
+.scene-chapter{max-width:calc(100% - 36px);white-space:normal;word-break:keep-all;text-align:center;line-height:1.3;font-size:var(--mobile-caption)}
+.ghud{height:58px;gap:8px;padding:4px 12px;align-items:center}
+.stagebadge{position:relative;flex:1 1 0;width:auto;min-width:0;height:48px;padding:7px 19px;gap:2px}
+.stagebadge strong,.stagebadge span{max-width:100%;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stagebadge strong{font-size:var(--mobile-label);line-height:1.15}.stagebadge span{font-size:var(--mobile-caption);line-height:1.15}
+.stagebadge:has(.tut-skip){padding-right:85px}.stagebadge .tut-skip{position:absolute!important;inset:50% 14px auto auto!important;transform:translateY(-50%)!important;min-height:44px!important;width:65px;padding:4px 3px;font-size:10px!important;line-height:1.15!important;box-shadow:none}
+.watch{width:50px;height:50px;flex:0 0 50px;font-size:20px;letter-spacing:-.04em;gap:1px}.watch small{font-size:9px}
+.gvoice{height:74px;gap:5px;padding:3px 8px}.silutap{flex:0 0 62px;width:62px;height:62px}
+.gvoice .dpanel{flex:1 1 0;width:0;min-width:0;height:68px;min-height:68px;padding:20px 17px 9px;justify-content:center;overflow:hidden}
+.gvoice .dpanel>b{font-size:10px;top:12.5%}.gvoice .dpanel>div{font-size:11px;line-height:1.38;overflow-wrap:anywhere;word-break:keep-all;max-height:40px;overflow-y:auto;scrollbar-width:thin}
+.modepill{font-size:10px;max-width:40%;white-space:normal;line-height:1.2;padding:5px 6px;top:12px;left:10px}
+.tutorial-guide{font-size:10px;line-height:1.4;max-width:56%;max-height:88px;overflow:auto;padding:6px 8px;top:9px;right:9px;word-break:keep-all}
+.gtray{height:58px;padding:8px 18px;gap:7px;min-width:0;overflow:hidden}
+.gtray>span{font-size:11px;line-height:1.25;flex:0 0 auto;white-space:nowrap}.gtray>small{font-size:10px;line-height:1.2;flex:0 0 47px}.tray-items{min-width:0;overflow-x:auto;overflow-y:hidden;height:44px;font-size:11px;white-space:nowrap}.restore{flex:0 0 44px;min-width:44px;width:44px;height:44px}
+.gtools{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;height:64px;padding:5px 12px}
+.gactions{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.55fr);gap:7px;height:62px;padding:6px 12px}
+.gwork .gtool{min-width:0;min-height:44px;padding:4px 3px;gap:2px;font-size:11px;line-height:1.15;white-space:nowrap;overflow:hidden}.gtool span{max-width:100%;overflow:hidden;text-overflow:ellipsis}.gtool img{width:27px;height:27px;flex:none}.gactions #finish{font-size:15px;min-width:0;height:49px}.gactions #undo,.gactions #reset{font-size:11px}
+.state-toast{max-width:90%;white-space:normal;overflow-wrap:anywhere;text-align:center;font-size:11px;line-height:1.4}
+.resulthead h2,.noteheading h2{font-size:var(--mobile-heading);line-height:1.25;word-break:keep-all}.resulthead small{font-size:var(--mobile-caption);line-height:1.3;overflow-wrap:anywhere}
+.resulthead,.resultpanel,.resultfoot,.noteheading,.openbook{min-width:0;flex-shrink:0}
+.resultart{flex:1 1 90px;min-height:72px;max-height:190px;overflow:hidden;align-items:center}.resultart img{min-width:0;max-width:44%;height:100%;max-height:190px;object-fit:contain}
+.resultpanel{min-height:0;padding:31px 34px 23px;display:flex;flex-direction:column;justify-content:center;overflow:visible}
+.scoreline{min-width:0;gap:6px;line-height:1.15}.scoreline>b{font-size:var(--mobile-grade);flex:none}.scoreline>strong{font-size:17px;white-space:nowrap}.rating{font-size:11px;min-width:0;line-height:1.3;gap:0}.rating>span{min-width:0;overflow-wrap:anywhere}.rating>b{flex:none;font-size:11px}.rating .bar{height:5px;margin:3px 0 5px}.resultpanel p{font-size:11px;line-height:1.45;overflow-wrap:anywhere;word-break:keep-all;margin:5px 0 0}
+.resultfoot{padding:6px 16px 12px}.resultfoot .gamebtn{width:100%;min-height:44px}
+.openbook{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;padding:25px 25px 36px;min-height:210px;max-height:290px;flex:1 1 auto;align-items:stretch}.bookpage{min-width:0;min-height:0;gap:6px;overflow:hidden}.bookpage>b{font-size:12px;white-space:nowrap;line-height:1.2}.bookshadow{height:100px;min-height:0;max-width:100%;object-fit:contain}.bookpage small{font-size:10px;line-height:1.35;overflow-wrap:anywhere;word-break:keep-all}.pickgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;min-width:0}.pickgrid span{aspect-ratio:auto;min-height:42px;padding:4px 2px;font-size:9px;line-height:1.3;word-break:keep-all;overflow-wrap:anywhere}
+.gamepage>.dpanel{flex:none;min-height:92px;padding:26px 23px 15px;line-height:1.4}
+.gamepage:has(.resultpanel),.gamepage:has(.openbook){overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+@media(max-width:350px){.stagebadge{padding-left:15px;padding-right:15px}.stagebadge:has(.tut-skip){padding-right:72px}.stagebadge .tut-skip{right:10px!important;width:58px}.stagebadge strong{font-size:11px;letter-spacing:0}.gtray{padding-left:15px;padding-right:15px}.gtray>small{display:none}.gamepage .cinematic-dialog .dpanel{padding-left:20px;padding-right:20px}.resultpanel{padding-left:26px;padding-right:26px}.openbook{padding-left:20px;padding-right:20px;gap:14px}.bookpage>b{font-size:11px}}
+@media(max-height:600px){.ghud{height:51px}.stagebadge{height:43px}.watch{width:44px;height:44px;flex-basis:44px;font-size:18px}.gvoice{height:63px}.silutap{width:53px;height:53px;flex-basis:53px}.gvoice .dpanel{height:57px;min-height:57px;padding:16px 14px 7px}.gvoice .dpanel>div{font-size:10px;max-height:34px}.gtray{height:53px;padding-top:5px;padding-bottom:5px}.gtools{height:57px}.gactions{height:56px}.gtool img{width:23px;height:23px}.gactions #finish{height:44px}.resultart{min-height:70px;max-height:110px}.resultpanel{padding:26px 28px 17px}.scoreline>b{font-size:30px}.resulthead h2,.noteheading h2{font-size:17px}.openbook{min-height:205px;padding-top:22px;padding-bottom:27px}.bookshadow{height:80px}}
