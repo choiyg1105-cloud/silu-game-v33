@@ -1,0 +1,35 @@
+/* Figma reference viewport: preserve coordinates and artwork with uniform scaling. */
+html,body{overflow:hidden}main.phone{position:absolute!important;left:50%;top:50%;width:390px!important;height:844px!important;max-width:none!important;max-height:none!important;margin:0!important;transform:translate(-50%,-50%) scale(var(--figma-scale,1));transform-origin:center;overflow:hidden;border:0;border-radius:0}
+.figma-screen{position:relative!important;display:block!important;width:390px!important;height:844px!important;min-width:390px!important;min-height:844px!important;padding:0!important;margin:0!important;overflow:hidden!important;box-sizing:border-box}
+.figma-placed{position:absolute!important;box-sizing:border-box!important;margin:0!important;min-width:0!important;min-height:0!important;max-width:none!important;max-height:none!important;right:auto!important;bottom:auto!important;transform:none!important}
+.gamepage.figma-screen.active-cinematic .characters.cinematic .visible-portrait.figma-placed{top:var(--fy)!important;left:var(--fx)!important;width:var(--fw)!important;height:var(--fh)!important;bottom:auto!important;transform:none!important;opacity:1!important;display:block!important;object-fit:contain!important}
+.figma-screen .figma-placed{left:var(--fx)!important;top:var(--fy)!important;width:var(--fw)!important;height:var(--fh)!important}
+.figma-screen .figma-placed.gboard{overflow:hidden!important;touch-action:none}
+.figma-screen .figma-placed.dpanel{padding:0!important;display:block!important;overflow:visible!important;background-size:100% 100%!important}
+.figma-screen .figma-placed.dpanel>b,.figma-screen .figma-placed.dpanel>div{margin:0!important;transform:none!important;display:flex!important;align-items:center;justify-content:flex-start;white-space:pre-line;line-height:1.45;overflow-wrap:anywhere;word-break:keep-all;overflow:visible!important}
+.figma-screen .figma-placed.dpanel>b{justify-content:center;white-space:nowrap;line-height:1}
+.figma-screen .figma-placed.gamebtn{padding:0!important;display:flex!important;align-items:center;justify-content:center;line-height:1.2!important;overflow:hidden}
+.figma-screen .figma-placed.gtool{padding:0!important;display:block!important;background:transparent!important;box-shadow:none!important;border:0!important;overflow:visible!important}
+.figma-screen .figma-tool-bg{pointer-events:none;border-radius:8px;background:#f8e6cf;border:1px solid #b79270;z-index:0}
+.figma-screen .gtool.selected .figma-tool-bg{background:#5c3449;border-color:#c2a171;box-shadow:inset 0 0 0 1px #c2a171}
+.figma-screen .gtool.selected>span{color:#fff4da}.figma-screen .gtool span{display:flex;align-items:center;justify-content:center;white-space:nowrap;pointer-events:none;z-index:1}.figma-screen .gtool img{z-index:1;pointer-events:none}
+.figma-screen .figma-placed.gtray{display:block!important;background:none!important;border:0!important;color:#fff0dc;pointer-events:none;overflow:visible!important;padding:0!important}
+.figma-screen .figma-placed.tray-items{pointer-events:auto;display:flex!important;align-items:center;justify-content:center;gap:5px;overflow-x:auto;overflow-y:hidden;white-space:nowrap;font-size:11px}
+.figma-screen .figma-placed.tray-items:has(button){justify-content:flex-start}.figma-screen .figma-placed.gtray>span{display:flex!important;align-items:center;justify-content:center;font-size:11px}
+.figma-screen .figma-tray-art,.figma-screen .figma-note-art{object-fit:fill!important;pointer-events:none}
+.figma-screen .figma-placed.openbook{display:block!important;background:none!important;overflow:visible!important;padding:0!important;pointer-events:none}
+.figma-screen .figma-note-label,.figma-screen .figma-pick-label{display:flex;justify-content:center;align-items:center;text-align:center;line-height:1.2}
+.figma-screen .figma-pick{pointer-events:auto;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;display:flex!important;flex-direction:column!important;overflow:visible!important;gap:0!important;color:#5c3b4b}
+.figma-screen .figma-pick .pick-image{width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important}.figma-screen .figma-pick span{position:absolute;left:0;right:0;bottom:0;transform:translateY(100%);font-size:10px!important;white-space:nowrap}
+.figma-screen .figma-placed.resultpanel{display:block!important;padding:0!important;overflow:visible!important}.figma-screen .figma-placed.rating{display:block!important;position:absolute!important}.figma-screen .figma-placed.rating .bar{margin:0!important}.figma-screen .figma-placed.rating .bar i{height:100%}
+.figma-screen .figma-placed.resultart{display:block!important;overflow:hidden!important;padding:0!important}.figma-screen .figma-placed.resultart img{object-fit:contain!important}
+.figma-screen .figma-placed.noteheading{display:block!important;padding:0!important;overflow:visible!important;background:none!important;border:0!important;box-shadow:none!important}
+.figma-screen .figma-note-head-bg{background:#fbefd9;border:1px solid #c2a171;border-radius:9px;pointer-events:none}
+.figma-screen .figma-placed.stagebadge{display:block!important;padding:0!important;background-size:100% 100%!important}.figma-screen .figma-placed.stagebadge strong,.figma-screen .figma-placed.stagebadge span{overflow:visible!important;text-overflow:clip!important;max-width:none!important;white-space:nowrap;display:flex;align-items:center}
+.figma-screen .figma-placed.watch{display:flex!important;align-items:center;justify-content:center;background-size:contain!important}
+.figma-screen .figma-placed.silutap{overflow:hidden!important}.figma-screen .figma-placed.siluface{object-fit:cover!important}
+.figma-screen .figma-mode{display:flex!important;align-items:center;justify-content:center;padding:0!important;line-height:1.2}
+.figma-screen .figma-placed .inspection-wait{height:100%;display:grid;place-content:center}
+.figma-screen .figma-placed.scene-chapter{transform:none!important;display:flex;align-items:center;justify-content:center}
+.figma-screen .figma-placed.tut-skip{position:absolute!important;inset:auto!important;left:var(--fx)!important;top:var(--fy)!important;width:var(--fw)!important;height:var(--fh)!important;transform:none!important}
+
